@@ -26,13 +26,14 @@ export default function Nav() {
 
         <nav className="nav-links" aria-label="Primary navigation">
           <a href="#services">Services</a>
+          <a href="#powder-coating">Coating Plant</a>
           <a href="#clients">Clients</a>
           <a href="#locations">Our Works</a>
           <a href="#contact">Contact</a>
         </nav>
 
         <div className="nav-ctas">
-          <a href="#contact" className="btn btn-primary">Get Quote</a>
+          <a href="tel:+918308185038" className="btn btn-primary">Call Now</a>
           <button className="nav-burger" aria-label="Open menu" aria-expanded={open} onClick={() => setOpen(!open)}>
             <svg width="22" height="14" viewBox="0 0 22 14" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path d="M0 1H22" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
@@ -47,11 +48,12 @@ export default function Nav() {
         <div className="mobile-menu-inner container">
           <nav className="mobile-nav">
             <a href="#services" onClick={() => setOpen(false)}>Services</a>
+            <a href="#powder-coating" onClick={() => setOpen(false)}>Coating Plant</a>
             <a href="#clients" onClick={() => setOpen(false)}>Clients</a>
             <a href="#locations" onClick={() => setOpen(false)}>Our Works</a>
             <a href="#contact" onClick={() => setOpen(false)}>Contact</a>
           </nav>
-          <a href="#contact" className="btn btn-primary mobile-cta" onClick={() => setOpen(false)}>Get Quote</a>
+          <a href="tel:+918308185038" className="btn btn-primary mobile-cta" onClick={() => setOpen(false)}>Call Now</a>
         </div>
       </div>
     </header>

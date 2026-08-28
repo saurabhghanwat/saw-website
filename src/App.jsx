@@ -3,6 +3,7 @@ import Nav from './components/Nav'
 import Hero from './components/Hero'
 import About from './components/About'
 import Services from './components/Services'
+import PowderCoating from './components/PowderCoating'
 import Clients from './components/Clients'
 import Locations from './components/Locations'
 import Contact from './components/Contact'
@@ -16,6 +17,7 @@ export default function App() {
       <main>
         <About />
         <Services />
+        <PowderCoating />
         <Clients />
         <Locations />
         <Contact />

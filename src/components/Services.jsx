@@ -24,6 +24,12 @@ const items = [
     badge: 'Materials',
     img: '/assets/hardware.png',
     desc: 'Supply of aluminium profiles, accessories, rubbers, fittings, locks, and essential hardware.'
+  },
+  {
+    title: 'Aluminium Powder Coating',
+    badge: 'Finishing',
+    img: '/assets/coated.jpg',
+    desc: 'Durable powder coating finishes that protect aluminium frames and give every project a clean, lasting look.'
   }
 ]
 

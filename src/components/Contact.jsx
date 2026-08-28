@@ -2,13 +2,15 @@ import React from 'react'
 
 const people = [
   {
-    name: 'Shri Bapu Ghanwat',
+    name: 'Mr. Bapu Ghanwat',
     role: 'Co-Founder',
+    description: 'Handles aluminium and UPVC window manufacturing requirements.',
     phones: ['8308185038', '9422606338']
   },
   {
-    name: 'Shri Vaibhav Ghanwat',
+    name: 'Mr. Vaibhav Ghanwat',
     role: 'Co-Founder',
+    description: 'Handles aluminium, glass, hardware, and complete material supply.',
     phones: ['8390413104', '9730580085']
   }
 ]
@@ -34,7 +36,6 @@ export default function Contact() {
           </p>
 
           <div className="contact-actions">
-            <a href="mailto:info@shriramaluminium.example" className="btn btn-primary">Request a Quote</a>
             <a href="tel:+918308185038" className="btn btn-secondary">Call Now</a>
           </div>
 
@@ -52,6 +53,7 @@ export default function Contact() {
               <div className="contact-info">
                 <h3>{p.name}</h3>
                 <div className="role">{p.role}</div>
+                <p className="contact-description">{p.description}</p>
                 <div className="contact-phone-list">
                   {p.phones.map((phone) => (
                     <a href={`tel:+91${phone}`} key={phone}>{phone}</a>

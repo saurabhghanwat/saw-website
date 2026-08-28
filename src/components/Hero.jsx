@@ -19,7 +19,7 @@ export default function Hero() {
 
           <div className="hero-ctas">
             <a href="#services" className="btn btn-ghost hero-cta outline">Explore Our Work</a>
-            <a href="#contact" className="btn btn-primary hero-cta">Get A Quote</a>
+            <a href="tel:+918308185038" className="btn btn-primary hero-cta">Call Now</a>
           </div>
         </div>
       </div>
