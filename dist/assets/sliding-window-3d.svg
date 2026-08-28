@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1">
+      <stop offset="0%" stop-color="#e6eefc"/>
+      <stop offset="100%" stop-color="#cfe4ff"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" x2="1">
+      <stop offset="0%" stop-color="#dbe8ff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#b6d4ff" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="20" stdDeviation="40" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <rect width="100%" height="100%" fill="url(#g1)" />
+
+  <!-- stylized 3D window shape -->
+  <g transform="translate(200,120)">
+    <rect x="0" y="0" width="1200" height="660" rx="18" fill="#f8fbff" filter="url(#shadow)"/>
+    <rect x="16" y="16" width="1168" height="628" rx="14" fill="url(#g2)"/>
+
+    <!-- frame lines -->
+    <g stroke="#0f172a" stroke-opacity="0.08" stroke-width="4">
+      <path d="M0 0 L60 -30 L1260 -30 L1200 0 Z" fill="#eaf4ff" transform="translate(0,24)" opacity="0.35"/>
+    </g>
+
+    <!-- vertical divider -->
+    <rect x="584" y="40" width="32" height="548" rx="6" fill="#cbdffd" opacity="0.9"/>
+
+    <!-- sliding pane highlights -->
+    <rect x="40" y="40" width="520" height="548" rx="8" fill="rgba(255,255,255,0.06)" />
+    <rect x="660" y="40" width="480" height="548" rx="8" fill="rgba(255,255,255,0.02)" />
+
+    <!-- handle hint -->
+    <rect x="520" y="420" width="16" height="40" rx="4" fill="#0f172a" opacity="0.18"/>
+  </g>
+
+  <!-- subtle texture -->
+  <g opacity="0.06">
+    <rect x="0" y="0" width="1600" height="900" fill="url(#g1)"/>
+  </g>
+</svg>
