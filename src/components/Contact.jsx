@@ -40,10 +40,6 @@ export default function Contact() {
 
           <div className="contact-meta">
             <div>
-              <strong>8+ Years</strong>
-              <span>Industry experience</span>
-            </div>
-            <div>
               <strong>Custom</strong>
               <span>Design & installation</span>
             </div>

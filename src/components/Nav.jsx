@@ -27,7 +27,7 @@ export default function Nav() {
         <nav className="nav-links" aria-label="Primary navigation">
           <a href="#services">Services</a>
           <a href="#clients">Clients</a>
-          <a href="#locations">Locations</a>
+          <a href="#locations">Our Works</a>
           <a href="#contact">Contact</a>
         </nav>
 
@@ -48,7 +48,7 @@ export default function Nav() {
           <nav className="mobile-nav">
             <a href="#services" onClick={() => setOpen(false)}>Services</a>
             <a href="#clients" onClick={() => setOpen(false)}>Clients</a>
-            <a href="#locations" onClick={() => setOpen(false)}>Locations</a>
+            <a href="#locations" onClick={() => setOpen(false)}>Our Works</a>
             <a href="#contact" onClick={() => setOpen(false)}>Contact</a>
           </nav>
           <a href="#contact" className="btn btn-primary mobile-cta" onClick={() => setOpen(false)}>Get Quote</a>
